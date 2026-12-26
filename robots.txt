@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kaewtahongsa-jpg.github.io/clarinerd/sitemap.xml
